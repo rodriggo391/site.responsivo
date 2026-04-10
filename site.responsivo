@@ -1,0 +1,156 @@
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Lora&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <header>
+    <div class="hamburger" onclick="document.querySelector('nav').classList.toggle('open')">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <nav>
+      <a href="#home">🏰 Home</a>
+      <a href="#about">📜 About Us</a>
+      <a href="#games">⚔️ Games</a>
+      <a href="#partners">🤝 Parceiros</a>
+      <a href="#jobs">🛡️ Trabalhe Conosco</a>
+      <a href="#contact">✉️ Contato</a>
+    </nav>
+  </header>
+
+  <div class="hero" id="home">
+    <div>
+      <h1>Reino Épico</h1>
+      <button class="btn">Start Adventure</button>
+    </div>
+  </div>
+
+  <section id="about">
+    <h2>📜 About Us</h2>
+    <p>História do estúdio e do universo medieval, com personagens lendários como arqueiros, elfos e magos.</p>
+  </section>
+
+  <section id="games">
+    <h2>⚔️ Games</h2>
+    <p>Catálogo de jogos com trailers e descrições, destacando o RPG principal.</p>
+  </section>
+
+  <section id="partners">
+    <h2>🤝 Empresas Parceiras</h2>
+    <p>Logotipos e descrições das alianças estratégicas.</p>
+  </section>
+
+  <section id="jobs">
+    <h2>🛡️ Trabalhe Conosco</h2>
+    <p>Formulário de candidatura e vagas abertas em estilo pergaminho.</p>
+  </section>
+
+  <section id="contact">
+    <h2>✉️ Contato</h2>
+    <p>Formulário e redes sociais em estilo medieval.</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Reino Épico - Todos os direitos reservados</p>
+  </footer>
+
+
+body {
+  margin: 0;
+  font-family: 'Lora', serif;
+  background: #0a0a0a url('fundo-pedra.jpg') repeat;
+  color: #f5f5f5;
+}
+
+header {
+  background: #1a1a1a;
+  border-bottom: 3px solid gold;
+  padding: 10px;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+}
+
+.hamburger {
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background: gold;
+  border-radius: 2px;
+}
+
+/* Menu escondido por padrão */
+nav {
+  position: absolute;
+  top: 50px;
+  left: -100%;
+  background: #1a1a1a;
+  width: 200px;
+  flex-direction: column;
+  transition: left 0.3s ease;
+  padding: 10px;
+}
+
+nav.open {
+  left: 0;
+}
+
+nav a {
+  color: gold;
+  margin: 10px 0;
+  text-decoration: none;
+  font-family: 'Cinzel Decorative', serif;
+  font-weight: bold;
+}
+
+/* Hero */
+.hero {
+  background: url('banner-castelo.jpg') no-repeat center center;
+  background-size: cover;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-top: 60px;
+}
+
+.hero h1 {
+  font-size: 2.5em;
+  text-shadow: 2px 2px 8px black;
+}
+
+.btn {
+  background: gold;
+  border: 2px solid #8a2be2;
+  padding: 12px 20px;
+  font-size: 1em;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+/* Seções */
+section {
+  padding: 40px 20px;
+  margin: auto;
+  max-width: 100%;
+  background-color: rgba(255,255,255,0.1);
+  margin-top: 20px;
+  border-radius: 8px;
+}
+
+footer {
+  background: #000;
+  border-top: 3px solid gold;
+  text-align: center;
+  padding: 15px;
+  font-family: 'Cinzel Decorative', serif;
+}
